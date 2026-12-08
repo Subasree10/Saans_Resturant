@@ -1,0 +1,9 @@
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/93bb3c32-2a32-488a-b367-ca40ad2958c9/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "standalone", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "93bb3c32-2a32-488a-b367-ca40ad2958c9" })
+    )
+</script>
